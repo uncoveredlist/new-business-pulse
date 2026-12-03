@@ -2,7 +2,7 @@
   "profile": "tabular-data-package",
   "name": "new-business-pulse",
   "title": "New Business Pulse",
-  "description": "Daily aggregate counts of new business filings in CO, NY, PA, CT and TX, scored for commercial insurance need. Compiled from public state records; business-level public records only, aggregate counts only, no personal data.",
+  "description": "Daily aggregate counts of new business filings in CO, NY, PA, and TX, scored for commercial insurance need. Compiled from public state records; business-level public records only, aggregate counts only, no personal data.",
   "version": "2026.10.1",
   "homepage": "https://uncoveredlist.com/pulse",
   "licenses": [
@@ -87,7 +87,7 @@
           {
             "name": "state",
             "type": "string",
-            "description": "CO, NY, PA, CT, TX or ALL",
+            "description": "CO, NY, PA, TX or ALL",
             "constraints": {
               "required": true,
               "enum": [
@@ -210,7 +210,7 @@
           {
             "name": "state",
             "type": "string",
-            "description": "CO, NY, PA, CT, TX or ALL",
+            "description": "CO, NY, PA, TX or ALL",
             "constraints": {
               "required": true,
               "enum": [
