@@ -36,12 +36,11 @@ Note: `data/pulse-latest.csv` in this repo is the rolling 30-day file. The site'
 | Colorado | Colorado Secretary of State | Business entity formations (domestic entities in Good Standing) |
 | New York | New York Department of State, Division of Corporations | Articles of Organization and Certificates of Incorporation |
 | Pennsylvania | Pennsylvania Department of State, Bureau of Corporations | New domestic business registrations (foreign registrations excluded) |
-| Connecticut | Connecticut Secretary of the State | New business registrations, with state-reported NAICS code |
 | Texas | Texas Comptroller of Public Accounts | New sales-tax permits for Texas locations (not Secretary of State formations; includes new locations of existing businesses) |
 
-Each state has its own date window, given in the `window_start` / `window_end` columns. States publish on different schedules: Colorado, New York and Connecticut usually 1–2 days after filing; Pennsylvania publishes its filings in batches, often several weeks apart, so PA counts can lag; Texas permits refresh about weekly. Today is never counted, and incomplete first or last days (under 40% of that state's typical day) are left out, so the rolling file's windows are shorter than 30 days for lagging states. **Compare shares, not raw counts, across states.**
+Each state has its own date window, given in the `window_start` / `window_end` columns. States publish on different schedules: Colorado and New York usually 1–2 days after filing; Pennsylvania publishes its filings in batches, often several weeks apart, so PA counts can lag; Texas permits refresh about weekly. Today is never counted, and incomplete first or last days (under 40% of that state's typical day) are left out, so the rolling file's windows are shorter than 30 days for lagging states. **Compare shares, not raw counts, across states.**
 
-**October 2026 edition** (`pulse-2026-10.csv`): 19,733 new businesses, 6,730 scored 70+ and 4,229 Hot. Windows: Pennsylvania Sep 17–Oct 2 (16 days), Texas Oct 3–17 (15 days), Colorado and Connecticut Oct 10–18 (9 days), New York Oct 10–16 (7 days). Overall Sep 17–Oct 18, 2026. It is not a full month.
+**October 2026 edition** (`pulse-2026-10.csv`): 18,916 new businesses, 6,248 scored 70+ and 3,988 Hot. Windows: Pennsylvania Sep 17–Oct 2 (16 days), Texas Oct 3–17 (15 days), Colorado Oct 10–18 (9 days), New York Oct 10–16 (7 days). Overall Sep 17–Oct 18, 2026. It is not a full month.
 
 ## Data dictionary
 
@@ -49,11 +48,11 @@ Each state has its own date window, given in the `window_start` / `window_end` c
 |---|---|---|
 | `edition` | string | `YYYY-MM` for a monthly edition, `rolling-30d` for the rolling file |
 | `level` | string | Row type: `all_states`, `all_states_industry`, `state`, `state_industry`, `state_top_area`, `state_filing_date` |
-| `state` | string | `CO`, `NY`, `PA`, `CT`, `TX`, or `ALL` |
+| `state` | string | `CO`, `NY`, `PA`, `TX`, or `ALL` |
 | `state_name` | string | State name (list of states for `ALL`) |
 | `window_start` / `window_end` | date | First and last filing (formation or permit) dates counted |
 | `industry` | string | Industry group (industry rows only): one of 20 segments or `Unclassified` |
-| `area_type` / `area` | string | `county` (NY, PA, TX) or `city` (CO, CT) and its name (`state_top_area` rows only) |
+| `area_type` / `area` | string | `county` (NY, PA, TX) or `city` (CO) and its name (`state_top_area` rows only) |
 | `filing_date` | date | Single filing day (`state_filing_date` rows only) |
 | `new_businesses` | integer | New businesses counted |
 | `scored_70_plus` | integer | Of those, how many scored 70 or higher (high need) |
@@ -77,7 +76,7 @@ Full detail: https://uncoveredlist.com/methodology
 - **Texas counts permits**, not formations, including new locations of existing businesses.
 - **Industry tags can be wrong**, and some businesses can't be classified from their name alone (13% `Unclassified` in October 2026).
 - **Filtering is rules-based**, so some shells and mail drops get through and some real businesses are removed.
-- **Scores reflect what each state publishes.** States that report NAICS codes or more fields can score higher for the same industry. Connecticut's 70+ share is not comparable across Oct 19, 2026, when a bonus for a published business email was removed.
+- **Scores reflect what each state publishes.** States that report NAICS codes or more fields can score higher for the same industry.
 - **Public records have errors and delays**, and states can change or stop a feed.
 - **Not advice.** Scores are estimates for prioritization, not insurance, underwriting, legal or compliance advice.
 

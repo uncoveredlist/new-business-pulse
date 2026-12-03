@@ -1,26 +1,26 @@
 edition,level,state,state_name,window_start,window_end,industry,area_type,area,filing_date,new_businesses,scored_70_plus,hot
-2026-10,all_states,ALL,"Colorado, New York, Pennsylvania, Connecticut, Texas",2026-09-17,2026-10-18,,,,,19733,6730,4229
-2026-10,all_states_industry,ALL,"Colorado, New York, Pennsylvania, Connecticut, Texas",2026-09-17,2026-10-18,Retail & E-commerce,,,,3833,92,0
-2026-10,all_states_industry,ALL,"Colorado, New York, Pennsylvania, Connecticut, Texas",2026-09-17,2026-10-18,Unclassified,,,,2642,0,0
-2026-10,all_states_industry,ALL,"Colorado, New York, Pennsylvania, Connecticut, Texas",2026-09-17,2026-10-18,Professional Services,,,,2103,0,0
-2026-10,all_states_industry,ALL,"Colorado, New York, Pennsylvania, Connecticut, Texas",2026-09-17,2026-10-18,"Restaurants, Food & Bars",,,,1405,1403,1119
-2026-10,all_states_industry,ALL,"Colorado, New York, Pennsylvania, Connecticut, Texas",2026-09-17,2026-10-18,Construction & Contractors,,,,1310,1310,1310
-2026-10,all_states_industry,ALL,"Colorado, New York, Pennsylvania, Connecticut, Texas",2026-09-17,2026-10-18,Real Estate & Property Holding,,,,1163,0,0
-2026-10,all_states_industry,ALL,"Colorado, New York, Pennsylvania, Connecticut, Texas",2026-09-17,2026-10-18,"Cleaning, Landscaping & Home Services",,,,813,613,0
-2026-10,all_states_industry,ALL,"Colorado, New York, Pennsylvania, Connecticut, Texas",2026-09-17,2026-10-18,Manufacturing & Industrial,,,,767,627,0
-2026-10,all_states_industry,ALL,"Colorado, New York, Pennsylvania, Connecticut, Texas",2026-09-17,2026-10-18,Trucking & Transportation,,,,749,747,747
-2026-10,all_states_industry,ALL,"Colorado, New York, Pennsylvania, Connecticut, Texas",2026-09-17,2026-10-18,Healthcare & Wellness,,,,649,641,579
-2026-10,all_states_industry,ALL,"Colorado, New York, Pennsylvania, Connecticut, Texas",2026-09-17,2026-10-18,Auto Services & Dealers,,,,634,492,437
-2026-10,all_states_industry,ALL,"Colorado, New York, Pennsylvania, Connecticut, Texas",2026-09-17,2026-10-18,Technology & Software,,,,600,0,0
-2026-10,all_states_industry,ALL,"Colorado, New York, Pennsylvania, Connecticut, Texas",2026-09-17,2026-10-18,Wholesale & Distribution,,,,532,357,0
-2026-10,all_states_industry,ALL,"Colorado, New York, Pennsylvania, Connecticut, Texas",2026-09-17,2026-10-18,Beauty & Personal Care,,,,523,22,0
-2026-10,all_states_industry,ALL,"Colorado, New York, Pennsylvania, Connecticut, Texas",2026-09-17,2026-10-18,Holding / Investment Shell,,,,511,0,0
-2026-10,all_states_industry,ALL,"Colorado, New York, Pennsylvania, Connecticut, Texas",2026-09-17,2026-10-18,Nonprofit / Religious,,,,384,0,0
-2026-10,all_states_industry,ALL,"Colorado, New York, Pennsylvania, Connecticut, Texas",2026-09-17,2026-10-18,Fitness & Recreation,,,,349,101,0
-2026-10,all_states_industry,ALL,"Colorado, New York, Pennsylvania, Connecticut, Texas",2026-09-17,2026-10-18,Hospitality & Events,,,,319,109,0
-2026-10,all_states_industry,ALL,"Colorado, New York, Pennsylvania, Connecticut, Texas",2026-09-17,2026-10-18,Agriculture & Cannabis,,,,216,55,0
-2026-10,all_states_industry,ALL,"Colorado, New York, Pennsylvania, Connecticut, Texas",2026-09-17,2026-10-18,Childcare & Education,,,,172,111,0
-2026-10,all_states_industry,ALL,"Colorado, New York, Pennsylvania, Connecticut, Texas",2026-09-17,2026-10-18,Security & Staffing,,,,59,50,37
+2026-10,all_states,ALL,"Colorado, New York, Pennsylvania, Texas",2026-09-17,2026-10-18,,,,,18916,6248,3988
+2026-10,all_states_industry,ALL,"Colorado, New York, Pennsylvania, Texas",2026-09-17,2026-10-18,Retail & E-commerce,,,,3739,0,0
+2026-10,all_states_industry,ALL,"Colorado, New York, Pennsylvania, Texas",2026-09-17,2026-10-18,Unclassified,,,,2641,0,0
+2026-10,all_states_industry,ALL,"Colorado, New York, Pennsylvania, Texas",2026-09-17,2026-10-18,Professional Services,,,,1952,0,0
+2026-10,all_states_industry,ALL,"Colorado, New York, Pennsylvania, Texas",2026-09-17,2026-10-18,"Restaurants, Food & Bars",,,,1360,1358,1074
+2026-10,all_states_industry,ALL,"Colorado, New York, Pennsylvania, Texas",2026-09-17,2026-10-18,Construction & Contractors,,,,1230,1230,1230
+2026-10,all_states_industry,ALL,"Colorado, New York, Pennsylvania, Texas",2026-09-17,2026-10-18,Real Estate & Property Holding,,,,1057,0,0
+2026-10,all_states_industry,ALL,"Colorado, New York, Pennsylvania, Texas",2026-09-17,2026-10-18,"Cleaning, Landscaping & Home Services",,,,771,571,0
+2026-10,all_states_industry,ALL,"Colorado, New York, Pennsylvania, Texas",2026-09-17,2026-10-18,Manufacturing & Industrial,,,,748,608,0
+2026-10,all_states_industry,ALL,"Colorado, New York, Pennsylvania, Texas",2026-09-17,2026-10-18,Trucking & Transportation,,,,710,708,708
+2026-10,all_states_industry,ALL,"Colorado, New York, Pennsylvania, Texas",2026-09-17,2026-10-18,Auto Services & Dealers,,,,615,473,418
+2026-10,all_states_industry,ALL,"Colorado, New York, Pennsylvania, Texas",2026-09-17,2026-10-18,Healthcare & Wellness,,,,592,584,523
+2026-10,all_states_industry,ALL,"Colorado, New York, Pennsylvania, Texas",2026-09-17,2026-10-18,Technology & Software,,,,550,0,0
+2026-10,all_states_industry,ALL,"Colorado, New York, Pennsylvania, Texas",2026-09-17,2026-10-18,Wholesale & Distribution,,,,516,341,0
+2026-10,all_states_industry,ALL,"Colorado, New York, Pennsylvania, Texas",2026-09-17,2026-10-18,Holding / Investment Shell,,,,507,0,0
+2026-10,all_states_industry,ALL,"Colorado, New York, Pennsylvania, Texas",2026-09-17,2026-10-18,Beauty & Personal Care,,,,501,0,0
+2026-10,all_states_industry,ALL,"Colorado, New York, Pennsylvania, Texas",2026-09-17,2026-10-18,Nonprofit / Religious,,,,366,0,0
+2026-10,all_states_industry,ALL,"Colorado, New York, Pennsylvania, Texas",2026-09-17,2026-10-18,Fitness & Recreation,,,,329,83,0
+2026-10,all_states_industry,ALL,"Colorado, New York, Pennsylvania, Texas",2026-09-17,2026-10-18,Hospitality & Events,,,,306,97,0
+2026-10,all_states_industry,ALL,"Colorado, New York, Pennsylvania, Texas",2026-09-17,2026-10-18,Agriculture & Cannabis,,,,213,52,0
+2026-10,all_states_industry,ALL,"Colorado, New York, Pennsylvania, Texas",2026-09-17,2026-10-18,Childcare & Education,,,,156,95,0
+2026-10,all_states_industry,ALL,"Colorado, New York, Pennsylvania, Texas",2026-09-17,2026-10-18,Security & Staffing,,,,57,48,35
 2026-10,state,CO,Colorado,2026-10-10,2026-10-18,,,,,2861,897,653
 2026-10,state_industry,CO,Colorado,2026-10-10,2026-10-18,Unclassified,,,,834,0,0
 2026-10,state_industry,CO,Colorado,2026-10-10,2026-10-18,Professional Services,,,,372,0,0
@@ -134,42 +134,6 @@ edition,level,state,state_name,window_start,window_end,industry,area_type,area,f
 2026-10,state_filing_date,PA,Pennsylvania,2026-09-17,2026-10-02,,,,2026-09-30,369,,
 2026-10,state_filing_date,PA,Pennsylvania,2026-09-17,2026-10-02,,,,2026-10-01,262,,
 2026-10,state_filing_date,PA,Pennsylvania,2026-09-17,2026-10-02,,,,2026-10-02,14,,
-2026-10,state,CT,Connecticut,2026-10-10,2026-10-18,,,,,817,482,241
-2026-10,state_industry,CT,Connecticut,2026-10-10,2026-10-18,Professional Services,,,,151,0,0
-2026-10,state_industry,CT,Connecticut,2026-10-10,2026-10-18,Real Estate & Property Holding,,,,106,0,0
-2026-10,state_industry,CT,Connecticut,2026-10-10,2026-10-18,Retail & E-commerce,,,,94,92,0
-2026-10,state_industry,CT,Connecticut,2026-10-10,2026-10-18,Construction & Contractors,,,,80,80,80
-2026-10,state_industry,CT,Connecticut,2026-10-10,2026-10-18,Healthcare & Wellness,,,,57,57,56
-2026-10,state_industry,CT,Connecticut,2026-10-10,2026-10-18,Technology & Software,,,,50,0,0
-2026-10,state_industry,CT,Connecticut,2026-10-10,2026-10-18,"Restaurants, Food & Bars",,,,45,45,45
-2026-10,state_industry,CT,Connecticut,2026-10-10,2026-10-18,"Cleaning, Landscaping & Home Services",,,,42,42,0
-2026-10,state_industry,CT,Connecticut,2026-10-10,2026-10-18,Trucking & Transportation,,,,39,39,39
-2026-10,state_industry,CT,Connecticut,2026-10-10,2026-10-18,Beauty & Personal Care,,,,22,22,0
-2026-10,state_industry,CT,Connecticut,2026-10-10,2026-10-18,Fitness & Recreation,,,,20,18,0
-2026-10,state_industry,CT,Connecticut,2026-10-10,2026-10-18,Auto Services & Dealers,,,,19,19,19
-2026-10,state_industry,CT,Connecticut,2026-10-10,2026-10-18,Manufacturing & Industrial,,,,19,19,0
-2026-10,state_industry,CT,Connecticut,2026-10-10,2026-10-18,Nonprofit / Religious,,,,18,0,0
-2026-10,state_industry,CT,Connecticut,2026-10-10,2026-10-18,Childcare & Education,,,,16,16,0
-2026-10,state_industry,CT,Connecticut,2026-10-10,2026-10-18,Wholesale & Distribution,,,,16,16,0
-2026-10,state_industry,CT,Connecticut,2026-10-10,2026-10-18,Hospitality & Events,,,,13,12,0
-2026-10,state_industry,CT,Connecticut,2026-10-10,2026-10-18,Holding / Investment Shell,,,,4,0,0
-2026-10,state_industry,CT,Connecticut,2026-10-10,2026-10-18,Agriculture & Cannabis,,,,3,3,0
-2026-10,state_industry,CT,Connecticut,2026-10-10,2026-10-18,Security & Staffing,,,,2,2,2
-2026-10,state_industry,CT,Connecticut,2026-10-10,2026-10-18,Unclassified,,,,1,0,0
-2026-10,state_top_area,CT,Connecticut,2026-10-10,2026-10-18,,city,Stamford,,43,28,
-2026-10,state_top_area,CT,Connecticut,2026-10-10,2026-10-18,,city,Bridgeport,,35,23,
-2026-10,state_top_area,CT,Connecticut,2026-10-10,2026-10-18,,city,New Haven,,33,22,
-2026-10,state_top_area,CT,Connecticut,2026-10-10,2026-10-18,,city,Hartford,,25,17,
-2026-10,state_top_area,CT,Connecticut,2026-10-10,2026-10-18,,city,Waterbury,,25,20,
-2026-10,state_filing_date,CT,Connecticut,2026-10-10,2026-10-18,,,,2026-10-10,53,,
-2026-10,state_filing_date,CT,Connecticut,2026-10-10,2026-10-18,,,,2026-10-11,46,,
-2026-10,state_filing_date,CT,Connecticut,2026-10-10,2026-10-18,,,,2026-10-12,129,,
-2026-10,state_filing_date,CT,Connecticut,2026-10-10,2026-10-18,,,,2026-10-13,154,,
-2026-10,state_filing_date,CT,Connecticut,2026-10-10,2026-10-18,,,,2026-10-14,135,,
-2026-10,state_filing_date,CT,Connecticut,2026-10-10,2026-10-18,,,,2026-10-15,139,,
-2026-10,state_filing_date,CT,Connecticut,2026-10-10,2026-10-18,,,,2026-10-16,106,,
-2026-10,state_filing_date,CT,Connecticut,2026-10-10,2026-10-18,,,,2026-10-17,23,,
-2026-10,state_filing_date,CT,Connecticut,2026-10-10,2026-10-18,,,,2026-10-18,32,,
 2026-10,state,TX,Texas,2026-10-03,2026-10-17,,,,,8057,2996,1499
 2026-10,state_industry,TX,Texas,2026-10-03,2026-10-17,Retail & E-commerce,,,,3219,0,0
 2026-10,state_industry,TX,Texas,2026-10-03,2026-10-17,"Restaurants, Food & Bars",,,,927,927,644
