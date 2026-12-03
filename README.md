@@ -1,8 +1,8 @@
 # New Business Pulse
 
-Daily aggregate counts of new business filings in Colorado, New York, Pennsylvania, Connecticut and Texas, scored for commercial insurance need. Published by [UncoveredList](https://uncoveredlist.com/pulse).
+Daily aggregate counts of new business filings in Colorado, New York, Pennsylvania and Texas, scored for commercial insurance need. Published by [UncoveredList](https://uncoveredlist.com/pulse).
 
-**Last updated:** Dec 2, 2026, 8:16 AM CT. `data/pulse-latest.csv` covers filing dates 2026-11-02 to 2026-12-01 (CO 2026-11-02..2026-11-30, NY 2026-11-02..2026-11-30, PA missing, CT 2026-11-02..2026-12-01, TX 2026-11-02..2026-11-24).
+**Last updated:** Dec 3, 2026, 9:34 AM CT. `data/pulse-latest.csv` covers filing dates 2026-10-04 to 2026-12-02 (CO 2026-11-03..2026-12-02, NY 2026-11-03..2026-12-01, PA 2026-10-04..2026-10-30, TX 2026-11-03..2026-11-24).
 
 - **Live report:** https://uncoveredlist.com/pulse
 - **Methodology:** https://uncoveredlist.com/methodology
@@ -16,7 +16,7 @@ Daily aggregate counts of new business filings in Colorado, New York, Pennsylvan
 
 The New Business Pulse counts new businesses that appear in official state records, broken down by state, industry, top county or city, and filing date, and shows how many score as likely commercial insurance buyers. It is built from the same pipeline that powers UncoveredList, a daily list of newly registered businesses for commercial P&C agents.
 
-**Business-level public records only.** This dataset holds aggregate counts, never individual business records. There are no business names, owner, officer or registered-agent names, street addresses, filing or entity IDs, phone numbers, emails or per-business scores. The smallest geography is a county (NY, PA, TX) or a city (CO, CT), and only the top areas per state with at least 5 businesses are listed.
+**Business-level public records only.** This dataset holds aggregate counts, never individual business records. There are no business names, owner, officer or registered-agent names, street addresses, filing or entity IDs, phone numbers, emails or per-business scores. The smallest geography is a county (NY, PA, TX) or a city (CO), and only the top areas per state with at least 5 businesses are listed.
 
 ## Files
 
@@ -67,7 +67,7 @@ Full detail: https://uncoveredlist.com/methodology
 
 - **Sources.** Public records from each state's official open-data portal, read through public APIs, read-only. No logins, no paid data.
 - **Filters.** Before counting, we remove holding and investment shells, registered-agent mail drops, New York filings served only through an agent company, shared virtual-office addresses (10 or more new entities at one address), and out-of-state or inactive entities.
-- **Industry tags.** Assigned in three steps: the state NAICS code where the state reports one (Connecticut, Texas), keyword rules on the business name, then AI review that confirms or corrects the rules' answer. Low-confidence AI guesses never replace the rules, and names that say nothing about the business stay `Unclassified`.
+- **Industry tags.** Assigned in three steps: the state NAICS code where the state reports one (Texas), keyword rules on the business name, then AI review that confirms or corrects the rules' answer. Low-confidence AI guesses never replace the rules, and names that say nothing about the business stay `Unclassified`.
 - **Score.** A rules-based 1–100 commercial insurance need score: a base score by industry, plus adjustments from the record (for example a state NAICS code, a physical address, a new USDOT registration, a pending liquor license; minus points for PO-box-only addresses, low-confidence tags, nonprofits and Texas new locations of existing permit holders). **High need = 70+.** **Hot** = a business in a high-urgency industry (trucking, construction, restaurants and bars, healthcare, auto services, security and staffing) scoring 75 or more. Super hot is not reported in the Pulse.
 
 ## Limits
