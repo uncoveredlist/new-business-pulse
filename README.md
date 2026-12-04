@@ -2,7 +2,7 @@
 
 Daily aggregate counts of new business filings in Colorado, New York, Pennsylvania and Texas, scored for commercial insurance need. Published by [UncoveredList](https://uncoveredlist.com/pulse).
 
-**Last updated:** Dec 3, 2026, 10:09 AM CT. `data/pulse-latest.csv` covers filing dates 2026-10-04 to 2026-12-02 (CO 2026-11-03..2026-12-02, NY 2026-11-03..2026-12-01, PA 2026-10-04..2026-10-30, TX 2026-11-03..2026-11-24).
+**Last updated:** Dec 4, 2026, 8:16 AM CT. `data/pulse-latest.csv` covers filing dates 2026-11-04 to 2026-12-03 (CO 2026-11-04..2026-12-03, NY 2026-11-04..2026-12-02, PA 2026-11-04..2026-11-29, TX 2026-11-04..2026-11-24).
 
 - **Live report:** https://uncoveredlist.com/pulse
 - **Methodology:** https://uncoveredlist.com/methodology
