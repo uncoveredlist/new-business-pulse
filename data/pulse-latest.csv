@@ -1,218 +1,214 @@
 edition,level,state,state_name,window_start,window_end,industry,area_type,area,filing_date,new_businesses,scored_70_plus,hot
-rolling-30d,all_states,ALL,"Colorado, New York, Pennsylvania, Texas",2026-11-25,2026-12-23,,,,,39502,11556,7323
-rolling-30d,all_states_industry,ALL,"Colorado, New York, Pennsylvania, Texas",2026-11-25,2026-12-23,Unclassified,,,,7729,0,0
-rolling-30d,all_states_industry,ALL,"Colorado, New York, Pennsylvania, Texas",2026-11-25,2026-12-23,Retail & E-commerce,,,,6783,1,0
-rolling-30d,all_states_industry,ALL,"Colorado, New York, Pennsylvania, Texas",2026-11-25,2026-12-23,Professional Services,,,,4182,0,0
-rolling-30d,all_states_industry,ALL,"Colorado, New York, Pennsylvania, Texas",2026-11-25,2026-12-23,"Restaurants, Food & Bars",,,,2494,2492,2030
-rolling-30d,all_states_industry,ALL,"Colorado, New York, Pennsylvania, Texas",2026-11-25,2026-12-23,Real Estate & Property Holding,,,,2416,0,0
-rolling-30d,all_states_industry,ALL,"Colorado, New York, Pennsylvania, Texas",2026-11-25,2026-12-23,Construction & Contractors,,,,2212,2212,2212
-rolling-30d,all_states_industry,ALL,"Colorado, New York, Pennsylvania, Texas",2026-11-25,2026-12-23,Technology & Software,,,,1467,0,0
-rolling-30d,all_states_industry,ALL,"Colorado, New York, Pennsylvania, Texas",2026-11-25,2026-12-23,Manufacturing & Industrial,,,,1426,1207,0
-rolling-30d,all_states_industry,ALL,"Colorado, New York, Pennsylvania, Texas",2026-11-25,2026-12-23,Wholesale & Distribution,,,,1316,836,0
-rolling-30d,all_states_industry,ALL,"Colorado, New York, Pennsylvania, Texas",2026-11-25,2026-12-23,"Cleaning, Landscaping & Home Services",,,,1296,849,0
-rolling-30d,all_states_industry,ALL,"Colorado, New York, Pennsylvania, Texas",2026-11-25,2026-12-23,Healthcare & Wellness,,,,1239,1228,1165
-rolling-30d,all_states_industry,ALL,"Colorado, New York, Pennsylvania, Texas",2026-11-25,2026-12-23,Holding / Investment Shell,,,,1184,0,0
-rolling-30d,all_states_industry,ALL,"Colorado, New York, Pennsylvania, Texas",2026-11-25,2026-12-23,Trucking & Transportation,,,,1137,1134,1134
-rolling-30d,all_states_industry,ALL,"Colorado, New York, Pennsylvania, Texas",2026-11-25,2026-12-23,Auto Services & Dealers,,,,1102,901,694
-rolling-30d,all_states_industry,ALL,"Colorado, New York, Pennsylvania, Texas",2026-11-25,2026-12-23,Beauty & Personal Care,,,,835,0,0
-rolling-30d,all_states_industry,ALL,"Colorado, New York, Pennsylvania, Texas",2026-11-25,2026-12-23,Fitness & Recreation,,,,640,181,0
-rolling-30d,all_states_industry,ALL,"Colorado, New York, Pennsylvania, Texas",2026-11-25,2026-12-23,Nonprofit / Religious,,,,630,0,0
-rolling-30d,all_states_industry,ALL,"Colorado, New York, Pennsylvania, Texas",2026-11-25,2026-12-23,Hospitality & Events,,,,615,148,0
-rolling-30d,all_states_industry,ALL,"Colorado, New York, Pennsylvania, Texas",2026-11-25,2026-12-23,Agriculture & Cannabis,,,,388,95,0
-rolling-30d,all_states_industry,ALL,"Colorado, New York, Pennsylvania, Texas",2026-11-25,2026-12-23,Childcare & Education,,,,253,124,0
-rolling-30d,all_states_industry,ALL,"Colorado, New York, Pennsylvania, Texas",2026-11-25,2026-12-23,Security & Staffing,,,,158,148,88
-rolling-30d,state,CO,Colorado,2026-11-25,2026-12-23,,,,,10416,2782,1909
-rolling-30d,state_industry,CO,Colorado,2026-11-25,2026-12-23,Unclassified,,,,3757,0,0
-rolling-30d,state_industry,CO,Colorado,2026-11-25,2026-12-23,Professional Services,,,,1239,0,0
-rolling-30d,state_industry,CO,Colorado,2026-11-25,2026-12-23,Construction & Contractors,,,,599,599,599
-rolling-30d,state_industry,CO,Colorado,2026-11-25,2026-12-23,Real Estate & Property Holding,,,,555,0,0
-rolling-30d,state_industry,CO,Colorado,2026-11-25,2026-12-23,Healthcare & Wellness,,,,445,435,435
-rolling-30d,state_industry,CO,Colorado,2026-11-25,2026-12-23,Retail & E-commerce,,,,439,0,0
-rolling-30d,state_industry,CO,Colorado,2026-11-25,2026-12-23,Trucking & Transportation,,,,408,406,406
-rolling-30d,state_industry,CO,Colorado,2026-11-25,2026-12-23,Technology & Software,,,,377,0,0
-rolling-30d,state_industry,CO,Colorado,2026-11-25,2026-12-23,Holding / Investment Shell,,,,349,0,0
-rolling-30d,state_industry,CO,Colorado,2026-11-25,2026-12-23,"Cleaning, Landscaping & Home Services",,,,315,314,0
-rolling-30d,state_industry,CO,Colorado,2026-11-25,2026-12-23,Wholesale & Distribution,,,,285,285,0
-rolling-30d,state_industry,CO,Colorado,2026-11-25,2026-12-23,"Restaurants, Food & Bars",,,,242,241,241
-rolling-30d,state_industry,CO,Colorado,2026-11-25,2026-12-23,Manufacturing & Industrial,,,,232,230,0
-rolling-30d,state_industry,CO,Colorado,2026-11-25,2026-12-23,Fitness & Recreation,,,,223,0,0
-rolling-30d,state_industry,CO,Colorado,2026-11-25,2026-12-23,Nonprofit / Religious,,,,197,0,0
-rolling-30d,state_industry,CO,Colorado,2026-11-25,2026-12-23,Auto Services & Dealers,,,,176,176,176
-rolling-30d,state_industry,CO,Colorado,2026-11-25,2026-12-23,Beauty & Personal Care,,,,171,0,0
-rolling-30d,state_industry,CO,Colorado,2026-11-25,2026-12-23,Agriculture & Cannabis,,,,151,0,0
-rolling-30d,state_industry,CO,Colorado,2026-11-25,2026-12-23,Hospitality & Events,,,,151,0,0
-rolling-30d,state_industry,CO,Colorado,2026-11-25,2026-12-23,Childcare & Education,,,,53,44,0
-rolling-30d,state_industry,CO,Colorado,2026-11-25,2026-12-23,Security & Staffing,,,,52,52,52
-rolling-30d,state_top_area,CO,Colorado,2026-11-25,2026-12-23,,city,Denver,,2066,513,
-rolling-30d,state_top_area,CO,Colorado,2026-11-25,2026-12-23,,city,Colorado Springs,,880,230,
-rolling-30d,state_top_area,CO,Colorado,2026-11-25,2026-12-23,,city,Aurora,,735,294,
-rolling-30d,state_top_area,CO,Colorado,2026-11-25,2026-12-23,,city,Boulder,,293,45,
-rolling-30d,state_top_area,CO,Colorado,2026-11-25,2026-12-23,,city,Fort Collins,,280,70,
-rolling-30d,state_filing_date,CO,Colorado,2026-11-25,2026-12-23,,,,2026-11-25,411,,
-rolling-30d,state_filing_date,CO,Colorado,2026-11-25,2026-12-23,,,,2026-11-26,223,,
-rolling-30d,state_filing_date,CO,Colorado,2026-11-25,2026-12-23,,,,2026-11-27,269,,
-rolling-30d,state_filing_date,CO,Colorado,2026-11-25,2026-12-23,,,,2026-11-28,154,,
-rolling-30d,state_filing_date,CO,Colorado,2026-11-25,2026-12-23,,,,2026-11-29,176,,
-rolling-30d,state_filing_date,CO,Colorado,2026-11-25,2026-12-23,,,,2026-11-30,551,,
-rolling-30d,state_filing_date,CO,Colorado,2026-11-25,2026-12-23,,,,2026-12-01,524,,
-rolling-30d,state_filing_date,CO,Colorado,2026-11-25,2026-12-23,,,,2026-12-02,481,,
-rolling-30d,state_filing_date,CO,Colorado,2026-11-25,2026-12-23,,,,2026-12-03,545,,
-rolling-30d,state_filing_date,CO,Colorado,2026-11-25,2026-12-23,,,,2026-12-04,363,,
-rolling-30d,state_filing_date,CO,Colorado,2026-11-25,2026-12-23,,,,2026-12-05,187,,
-rolling-30d,state_filing_date,CO,Colorado,2026-11-25,2026-12-23,,,,2026-12-06,205,,
-rolling-30d,state_filing_date,CO,Colorado,2026-11-25,2026-12-23,,,,2026-12-07,568,,
-rolling-30d,state_filing_date,CO,Colorado,2026-11-25,2026-12-23,,,,2026-12-08,533,,
-rolling-30d,state_filing_date,CO,Colorado,2026-11-25,2026-12-23,,,,2026-12-09,432,,
-rolling-30d,state_filing_date,CO,Colorado,2026-11-25,2026-12-23,,,,2026-12-10,428,,
-rolling-30d,state_filing_date,CO,Colorado,2026-11-25,2026-12-23,,,,2026-12-11,392,,
-rolling-30d,state_filing_date,CO,Colorado,2026-11-25,2026-12-23,,,,2026-12-12,194,,
-rolling-30d,state_filing_date,CO,Colorado,2026-11-25,2026-12-23,,,,2026-12-13,76,,
-rolling-30d,state_filing_date,CO,Colorado,2026-11-25,2026-12-23,,,,2026-12-14,500,,
-rolling-30d,state_filing_date,CO,Colorado,2026-11-25,2026-12-23,,,,2026-12-15,448,,
-rolling-30d,state_filing_date,CO,Colorado,2026-11-25,2026-12-23,,,,2026-12-16,452,,
-rolling-30d,state_filing_date,CO,Colorado,2026-11-25,2026-12-23,,,,2026-12-17,417,,
-rolling-30d,state_filing_date,CO,Colorado,2026-11-25,2026-12-23,,,,2026-12-18,389,,
-rolling-30d,state_filing_date,CO,Colorado,2026-11-25,2026-12-23,,,,2026-12-19,204,,
-rolling-30d,state_filing_date,CO,Colorado,2026-11-25,2026-12-23,,,,2026-12-20,152,,
-rolling-30d,state_filing_date,CO,Colorado,2026-11-25,2026-12-23,,,,2026-12-21,390,,
-rolling-30d,state_filing_date,CO,Colorado,2026-11-25,2026-12-23,,,,2026-12-22,391,,
-rolling-30d,state_filing_date,CO,Colorado,2026-11-25,2026-12-23,,,,2026-12-23,361,,
-rolling-30d,state,NY,New York,2026-11-25,2026-12-23,,,,,13860,2944,2451
-rolling-30d,state_industry,NY,New York,2026-11-25,2026-12-23,Unclassified,,,,3754,0,0
-rolling-30d,state_industry,NY,New York,2026-11-25,2026-12-23,Professional Services,,,,1700,0,0
-rolling-30d,state_industry,NY,New York,2026-11-25,2026-12-23,Real Estate & Property Holding,,,,1697,0,0
-rolling-30d,state_industry,NY,New York,2026-11-25,2026-12-23,Construction & Contractors,,,,783,783,783
-rolling-30d,state_industry,NY,New York,2026-11-25,2026-12-23,Holding / Investment Shell,,,,781,0,0
-rolling-30d,state_industry,NY,New York,2026-11-25,2026-12-23,Retail & E-commerce,,,,693,0,0
-rolling-30d,state_industry,NY,New York,2026-11-25,2026-12-23,"Restaurants, Food & Bars",,,,615,614,601
-rolling-30d,state_industry,NY,New York,2026-11-25,2026-12-23,Healthcare & Wellness,,,,576,576,563
-rolling-30d,state_industry,NY,New York,2026-11-25,2026-12-23,Trucking & Transportation,,,,503,502,502
-rolling-30d,state_industry,NY,New York,2026-11-25,2026-12-23,"Cleaning, Landscaping & Home Services",,,,349,2,0
-rolling-30d,state_industry,NY,New York,2026-11-25,2026-12-23,Nonprofit / Religious,,,,329,0,0
-rolling-30d,state_industry,NY,New York,2026-11-25,2026-12-23,Technology & Software,,,,317,0,0
-rolling-30d,state_industry,NY,New York,2026-11-25,2026-12-23,Wholesale & Distribution,,,,313,0,0
-rolling-30d,state_industry,NY,New York,2026-11-25,2026-12-23,Beauty & Personal Care,,,,295,0,0
-rolling-30d,state_industry,NY,New York,2026-11-25,2026-12-23,Hospitality & Events,,,,256,1,0
-rolling-30d,state_industry,NY,New York,2026-11-25,2026-12-23,Auto Services & Dealers,,,,215,209,2
-rolling-30d,state_industry,NY,New York,2026-11-25,2026-12-23,Manufacturing & Industrial,,,,203,196,0
-rolling-30d,state_industry,NY,New York,2026-11-25,2026-12-23,Fitness & Recreation,,,,188,1,0
-rolling-30d,state_industry,NY,New York,2026-11-25,2026-12-23,Agriculture & Cannabis,,,,123,0,0
-rolling-30d,state_industry,NY,New York,2026-11-25,2026-12-23,Childcare & Education,,,,110,0,0
-rolling-30d,state_industry,NY,New York,2026-11-25,2026-12-23,Security & Staffing,,,,60,60,0
-rolling-30d,state_top_area,NY,New York,2026-11-25,2026-12-23,,county,Kings,,2509,448,
-rolling-30d,state_top_area,NY,New York,2026-11-25,2026-12-23,,county,Queens,,1741,465,
-rolling-30d,state_top_area,NY,New York,2026-11-25,2026-12-23,,county,New York,,1641,231,
-rolling-30d,state_top_area,NY,New York,2026-11-25,2026-12-23,,county,Nassau,,1369,272,
-rolling-30d,state_top_area,NY,New York,2026-11-25,2026-12-23,,county,Suffolk,,1105,254,
-rolling-30d,state_filing_date,NY,New York,2026-11-25,2026-12-23,,,,2026-11-25,564,,
-rolling-30d,state_filing_date,NY,New York,2026-11-25,2026-12-23,,,,2026-11-26,147,,
-rolling-30d,state_filing_date,NY,New York,2026-11-25,2026-12-23,,,,2026-11-27,224,,
-rolling-30d,state_filing_date,NY,New York,2026-11-25,2026-12-23,,,,2026-11-28,128,,
-rolling-30d,state_filing_date,NY,New York,2026-11-25,2026-12-23,,,,2026-11-29,123,,
-rolling-30d,state_filing_date,NY,New York,2026-11-25,2026-12-23,,,,2026-11-30,681,,
-rolling-30d,state_filing_date,NY,New York,2026-11-25,2026-12-23,,,,2026-12-01,791,,
-rolling-30d,state_filing_date,NY,New York,2026-11-25,2026-12-23,,,,2026-12-02,709,,
-rolling-30d,state_filing_date,NY,New York,2026-11-25,2026-12-23,,,,2026-12-03,640,,
-rolling-30d,state_filing_date,NY,New York,2026-11-25,2026-12-23,,,,2026-12-04,578,,
-rolling-30d,state_filing_date,NY,New York,2026-11-25,2026-12-23,,,,2026-12-05,151,,
-rolling-30d,state_filing_date,NY,New York,2026-11-25,2026-12-23,,,,2026-12-06,160,,
-rolling-30d,state_filing_date,NY,New York,2026-11-25,2026-12-23,,,,2026-12-07,564,,
-rolling-30d,state_filing_date,NY,New York,2026-11-25,2026-12-23,,,,2026-12-08,808,,
-rolling-30d,state_filing_date,NY,New York,2026-11-25,2026-12-23,,,,2026-12-09,684,,
-rolling-30d,state_filing_date,NY,New York,2026-11-25,2026-12-23,,,,2026-12-10,693,,
-rolling-30d,state_filing_date,NY,New York,2026-11-25,2026-12-23,,,,2026-12-11,556,,
-rolling-30d,state_filing_date,NY,New York,2026-11-25,2026-12-23,,,,2026-12-12,145,,
-rolling-30d,state_filing_date,NY,New York,2026-11-25,2026-12-23,,,,2026-12-13,115,,
-rolling-30d,state_filing_date,NY,New York,2026-11-25,2026-12-23,,,,2026-12-14,802,,
-rolling-30d,state_filing_date,NY,New York,2026-11-25,2026-12-23,,,,2026-12-15,687,,
-rolling-30d,state_filing_date,NY,New York,2026-11-25,2026-12-23,,,,2026-12-16,701,,
-rolling-30d,state_filing_date,NY,New York,2026-11-25,2026-12-23,,,,2026-12-17,626,,
-rolling-30d,state_filing_date,NY,New York,2026-11-25,2026-12-23,,,,2026-12-18,515,,
-rolling-30d,state_filing_date,NY,New York,2026-11-25,2026-12-23,,,,2026-12-19,131,,
-rolling-30d,state_filing_date,NY,New York,2026-11-25,2026-12-23,,,,2026-12-20,129,,
-rolling-30d,state_filing_date,NY,New York,2026-11-25,2026-12-23,,,,2026-12-21,642,,
-rolling-30d,state_filing_date,NY,New York,2026-11-25,2026-12-23,,,,2026-12-22,654,,
-rolling-30d,state_filing_date,NY,New York,2026-11-25,2026-12-23,,,,2026-12-23,512,,
-rolling-30d,state,PA,Pennsylvania,2026-11-25,2026-11-30,,,,,862,326,234
-rolling-30d,state_industry,PA,Pennsylvania,2026-11-25,2026-11-30,Unclassified,,,,202,0,0
-rolling-30d,state_industry,PA,Pennsylvania,2026-11-25,2026-11-30,Professional Services,,,,98,0,0
-rolling-30d,state_industry,PA,Pennsylvania,2026-11-25,2026-11-30,Construction & Contractors,,,,73,73,73
-rolling-30d,state_industry,PA,Pennsylvania,2026-11-25,2026-11-30,Trucking & Transportation,,,,64,64,64
-rolling-30d,state_industry,PA,Pennsylvania,2026-11-25,2026-11-30,Real Estate & Property Holding,,,,62,0,0
-rolling-30d,state_industry,PA,Pennsylvania,2026-11-25,2026-11-30,"Cleaning, Landscaping & Home Services",,,,48,48,0
-rolling-30d,state_industry,PA,Pennsylvania,2026-11-25,2026-11-30,"Restaurants, Food & Bars",,,,34,34,34
-rolling-30d,state_industry,PA,Pennsylvania,2026-11-25,2026-11-30,Holding / Investment Shell,,,,32,0,0
-rolling-30d,state_industry,PA,Pennsylvania,2026-11-25,2026-11-30,Healthcare & Wellness,,,,31,30,30
-rolling-30d,state_industry,PA,Pennsylvania,2026-11-25,2026-11-30,Manufacturing & Industrial,,,,29,29,0
-rolling-30d,state_industry,PA,Pennsylvania,2026-11-25,2026-11-30,Nonprofit / Religious,,,,29,0,0
-rolling-30d,state_industry,PA,Pennsylvania,2026-11-25,2026-11-30,Auto Services & Dealers,,,,28,28,28
-rolling-30d,state_industry,PA,Pennsylvania,2026-11-25,2026-11-30,Technology & Software,,,,28,0,0
-rolling-30d,state_industry,PA,Pennsylvania,2026-11-25,2026-11-30,Retail & E-commerce,,,,24,0,0
-rolling-30d,state_industry,PA,Pennsylvania,2026-11-25,2026-11-30,Beauty & Personal Care,,,,20,0,0
-rolling-30d,state_industry,PA,Pennsylvania,2026-11-25,2026-11-30,Hospitality & Events,,,,18,0,0
-rolling-30d,state_industry,PA,Pennsylvania,2026-11-25,2026-11-30,Fitness & Recreation,,,,15,0,0
-rolling-30d,state_industry,PA,Pennsylvania,2026-11-25,2026-11-30,Wholesale & Distribution,,,,10,10,0
-rolling-30d,state_industry,PA,Pennsylvania,2026-11-25,2026-11-30,Agriculture & Cannabis,,,,7,0,0
-rolling-30d,state_industry,PA,Pennsylvania,2026-11-25,2026-11-30,Childcare & Education,,,,5,5,0
-rolling-30d,state_industry,PA,Pennsylvania,2026-11-25,2026-11-30,Security & Staffing,,,,5,5,5
-rolling-30d,state_top_area,PA,Pennsylvania,2026-11-25,2026-11-30,,county,Philadelphia,,190,83,
-rolling-30d,state_top_area,PA,Pennsylvania,2026-11-25,2026-11-30,,county,Allegheny,,66,22,
-rolling-30d,state_top_area,PA,Pennsylvania,2026-11-25,2026-11-30,,county,Bucks,,60,24,
-rolling-30d,state_top_area,PA,Pennsylvania,2026-11-25,2026-11-30,,county,Montgomery,,55,15,
-rolling-30d,state_top_area,PA,Pennsylvania,2026-11-25,2026-11-30,,county,Delaware,,39,13,
-rolling-30d,state_filing_date,PA,Pennsylvania,2026-11-25,2026-11-30,,,,2026-11-25,285,,
-rolling-30d,state_filing_date,PA,Pennsylvania,2026-11-25,2026-11-30,,,,2026-11-26,111,,
-rolling-30d,state_filing_date,PA,Pennsylvania,2026-11-25,2026-11-30,,,,2026-11-27,144,,
-rolling-30d,state_filing_date,PA,Pennsylvania,2026-11-25,2026-11-30,,,,2026-11-28,99,,
-rolling-30d,state_filing_date,PA,Pennsylvania,2026-11-25,2026-11-30,,,,2026-11-29,94,,
-rolling-30d,state_filing_date,PA,Pennsylvania,2026-11-25,2026-11-30,,,,2026-11-30,129,,
-rolling-30d,state,TX,Texas,2026-11-25,2026-12-23,,,,,14364,5504,2729
-rolling-30d,state_industry,TX,Texas,2026-11-25,2026-12-23,Retail & E-commerce,,,,5627,1,0
-rolling-30d,state_industry,TX,Texas,2026-11-25,2026-12-23,"Restaurants, Food & Bars",,,,1603,1603,1154
-rolling-30d,state_industry,TX,Texas,2026-11-25,2026-12-23,Professional Services,,,,1145,0,0
-rolling-30d,state_industry,TX,Texas,2026-11-25,2026-12-23,Manufacturing & Industrial,,,,962,752,0
-rolling-30d,state_industry,TX,Texas,2026-11-25,2026-12-23,Construction & Contractors,,,,757,757,757
-rolling-30d,state_industry,TX,Texas,2026-11-25,2026-12-23,Technology & Software,,,,745,0,0
-rolling-30d,state_industry,TX,Texas,2026-11-25,2026-12-23,Wholesale & Distribution,,,,708,541,0
-rolling-30d,state_industry,TX,Texas,2026-11-25,2026-12-23,Auto Services & Dealers,,,,683,488,488
-rolling-30d,state_industry,TX,Texas,2026-11-25,2026-12-23,"Cleaning, Landscaping & Home Services",,,,584,485,0
-rolling-30d,state_industry,TX,Texas,2026-11-25,2026-12-23,Beauty & Personal Care,,,,349,0,0
-rolling-30d,state_industry,TX,Texas,2026-11-25,2026-12-23,Fitness & Recreation,,,,214,180,0
-rolling-30d,state_industry,TX,Texas,2026-11-25,2026-12-23,Hospitality & Events,,,,190,147,0
-rolling-30d,state_industry,TX,Texas,2026-11-25,2026-12-23,Healthcare & Wellness,,,,187,187,137
-rolling-30d,state_industry,TX,Texas,2026-11-25,2026-12-23,Trucking & Transportation,,,,162,162,162
-rolling-30d,state_industry,TX,Texas,2026-11-25,2026-12-23,Agriculture & Cannabis,,,,107,95,0
-rolling-30d,state_industry,TX,Texas,2026-11-25,2026-12-23,Real Estate & Property Holding,,,,102,0,0
-rolling-30d,state_industry,TX,Texas,2026-11-25,2026-12-23,Childcare & Education,,,,85,75,0
-rolling-30d,state_industry,TX,Texas,2026-11-25,2026-12-23,Nonprofit / Religious,,,,75,0,0
-rolling-30d,state_industry,TX,Texas,2026-11-25,2026-12-23,Security & Staffing,,,,41,31,31
-rolling-30d,state_industry,TX,Texas,2026-11-25,2026-12-23,Holding / Investment Shell,,,,22,0,0
-rolling-30d,state_industry,TX,Texas,2026-11-25,2026-12-23,Unclassified,,,,16,0,0
-rolling-30d,state_top_area,TX,Texas,2026-11-25,2026-12-23,,county,Harris,,2263,878,
-rolling-30d,state_top_area,TX,Texas,2026-11-25,2026-12-23,,county,Dallas,,1195,457,
-rolling-30d,state_top_area,TX,Texas,2026-11-25,2026-12-23,,county,Travis,,976,322,
-rolling-30d,state_top_area,TX,Texas,2026-11-25,2026-12-23,,county,Tarrant,,931,347,
-rolling-30d,state_top_area,TX,Texas,2026-11-25,2026-12-23,,county,Bexar,,886,340,
-rolling-30d,state_filing_date,TX,Texas,2026-11-25,2026-12-23,,,,2026-11-25,383,,
-rolling-30d,state_filing_date,TX,Texas,2026-11-25,2026-12-23,,,,2026-11-30,410,,
-rolling-30d,state_filing_date,TX,Texas,2026-11-25,2026-12-23,,,,2026-12-01,1591,,
-rolling-30d,state_filing_date,TX,Texas,2026-11-25,2026-12-23,,,,2026-12-02,716,,
-rolling-30d,state_filing_date,TX,Texas,2026-11-25,2026-12-23,,,,2026-12-03,778,,
-rolling-30d,state_filing_date,TX,Texas,2026-11-25,2026-12-23,,,,2026-12-04,752,,
-rolling-30d,state_filing_date,TX,Texas,2026-11-25,2026-12-23,,,,2026-12-05,441,,
-rolling-30d,state_filing_date,TX,Texas,2026-11-25,2026-12-23,,,,2026-12-07,370,,
-rolling-30d,state_filing_date,TX,Texas,2026-11-25,2026-12-23,,,,2026-12-08,940,,
-rolling-30d,state_filing_date,TX,Texas,2026-11-25,2026-12-23,,,,2026-12-09,736,,
-rolling-30d,state_filing_date,TX,Texas,2026-11-25,2026-12-23,,,,2026-12-10,713,,
-rolling-30d,state_filing_date,TX,Texas,2026-11-25,2026-12-23,,,,2026-12-11,825,,
-rolling-30d,state_filing_date,TX,Texas,2026-11-25,2026-12-23,,,,2026-12-12,468,,
-rolling-30d,state_filing_date,TX,Texas,2026-11-25,2026-12-23,,,,2026-12-14,351,,
-rolling-30d,state_filing_date,TX,Texas,2026-11-25,2026-12-23,,,,2026-12-15,919,,
-rolling-30d,state_filing_date,TX,Texas,2026-11-25,2026-12-23,,,,2026-12-16,715,,
-rolling-30d,state_filing_date,TX,Texas,2026-11-25,2026-12-23,,,,2026-12-17,639,,
-rolling-30d,state_filing_date,TX,Texas,2026-11-25,2026-12-23,,,,2026-12-18,588,,
-rolling-30d,state_filing_date,TX,Texas,2026-11-25,2026-12-23,,,,2026-12-19,349,,
-rolling-30d,state_filing_date,TX,Texas,2026-11-25,2026-12-23,,,,2026-12-20,1,,
-rolling-30d,state_filing_date,TX,Texas,2026-11-25,2026-12-23,,,,2026-12-21,256,,
-rolling-30d,state_filing_date,TX,Texas,2026-11-25,2026-12-23,,,,2026-12-22,923,,
-rolling-30d,state_filing_date,TX,Texas,2026-11-25,2026-12-23,,,,2026-12-23,500,,
+rolling-30d,all_states,ALL,"Colorado, New York, Pennsylvania, Texas",2026-11-26,2026-12-24,,,,,38047,11089,7009
+rolling-30d,all_states_industry,ALL,"Colorado, New York, Pennsylvania, Texas",2026-11-26,2026-12-24,Unclassified,,,,7451,0,0
+rolling-30d,all_states_industry,ALL,"Colorado, New York, Pennsylvania, Texas",2026-11-26,2026-12-24,Retail & E-commerce,,,,6565,1,0
+rolling-30d,all_states_industry,ALL,"Colorado, New York, Pennsylvania, Texas",2026-11-26,2026-12-24,Professional Services,,,,4055,0,0
+rolling-30d,all_states_industry,ALL,"Colorado, New York, Pennsylvania, Texas",2026-11-26,2026-12-24,"Restaurants, Food & Bars",,,,2402,2400,1944
+rolling-30d,all_states_industry,ALL,"Colorado, New York, Pennsylvania, Texas",2026-11-26,2026-12-24,Real Estate & Property Holding,,,,2298,0,0
+rolling-30d,all_states_industry,ALL,"Colorado, New York, Pennsylvania, Texas",2026-11-26,2026-12-24,Construction & Contractors,,,,2113,2113,2113
+rolling-30d,all_states_industry,ALL,"Colorado, New York, Pennsylvania, Texas",2026-11-26,2026-12-24,Technology & Software,,,,1412,0,0
+rolling-30d,all_states_industry,ALL,"Colorado, New York, Pennsylvania, Texas",2026-11-26,2026-12-24,Manufacturing & Industrial,,,,1377,1162,0
+rolling-30d,all_states_industry,ALL,"Colorado, New York, Pennsylvania, Texas",2026-11-26,2026-12-24,Wholesale & Distribution,,,,1252,799,0
+rolling-30d,all_states_industry,ALL,"Colorado, New York, Pennsylvania, Texas",2026-11-26,2026-12-24,"Cleaning, Landscaping & Home Services",,,,1246,814,0
+rolling-30d,all_states_industry,ALL,"Colorado, New York, Pennsylvania, Texas",2026-11-26,2026-12-24,Healthcare & Wellness,,,,1191,1181,1119
+rolling-30d,all_states_industry,ALL,"Colorado, New York, Pennsylvania, Texas",2026-11-26,2026-12-24,Holding / Investment Shell,,,,1147,0,0
+rolling-30d,all_states_industry,ALL,"Colorado, New York, Pennsylvania, Texas",2026-11-26,2026-12-24,Trucking & Transportation,,,,1090,1090,1090
+rolling-30d,all_states_industry,ALL,"Colorado, New York, Pennsylvania, Texas",2026-11-26,2026-12-24,Auto Services & Dealers,,,,1054,854,659
+rolling-30d,all_states_industry,ALL,"Colorado, New York, Pennsylvania, Texas",2026-11-26,2026-12-24,Beauty & Personal Care,,,,786,0,0
+rolling-30d,all_states_industry,ALL,"Colorado, New York, Pennsylvania, Texas",2026-11-26,2026-12-24,Fitness & Recreation,,,,625,177,0
+rolling-30d,all_states_industry,ALL,"Colorado, New York, Pennsylvania, Texas",2026-11-26,2026-12-24,Nonprofit / Religious,,,,612,0,0
+rolling-30d,all_states_industry,ALL,"Colorado, New York, Pennsylvania, Texas",2026-11-26,2026-12-24,Hospitality & Events,,,,601,142,0
+rolling-30d,all_states_industry,ALL,"Colorado, New York, Pennsylvania, Texas",2026-11-26,2026-12-24,Agriculture & Cannabis,,,,374,93,0
+rolling-30d,all_states_industry,ALL,"Colorado, New York, Pennsylvania, Texas",2026-11-26,2026-12-24,Childcare & Education,,,,241,118,0
+rolling-30d,all_states_industry,ALL,"Colorado, New York, Pennsylvania, Texas",2026-11-26,2026-12-24,Security & Staffing,,,,155,145,84
+rolling-30d,state,CO,Colorado,2026-11-26,2026-12-24,,,,,10219,2714,1876
+rolling-30d,state_industry,CO,Colorado,2026-11-26,2026-12-24,Unclassified,,,,3703,0,0
+rolling-30d,state_industry,CO,Colorado,2026-11-26,2026-12-24,Professional Services,,,,1230,0,0
+rolling-30d,state_industry,CO,Colorado,2026-11-26,2026-12-24,Construction & Contractors,,,,587,587,587
+rolling-30d,state_industry,CO,Colorado,2026-11-26,2026-12-24,Real Estate & Property Holding,,,,545,0,0
+rolling-30d,state_industry,CO,Colorado,2026-11-26,2026-12-24,Healthcare & Wellness,,,,436,427,427
+rolling-30d,state_industry,CO,Colorado,2026-11-26,2026-12-24,Retail & E-commerce,,,,423,0,0
+rolling-30d,state_industry,CO,Colorado,2026-11-26,2026-12-24,Trucking & Transportation,,,,410,410,410
+rolling-30d,state_industry,CO,Colorado,2026-11-26,2026-12-24,Technology & Software,,,,366,0,0
+rolling-30d,state_industry,CO,Colorado,2026-11-26,2026-12-24,Holding / Investment Shell,,,,344,0,0
+rolling-30d,state_industry,CO,Colorado,2026-11-26,2026-12-24,"Cleaning, Landscaping & Home Services",,,,308,307,0
+rolling-30d,state_industry,CO,Colorado,2026-11-26,2026-12-24,Wholesale & Distribution,,,,271,271,0
+rolling-30d,state_industry,CO,Colorado,2026-11-26,2026-12-24,"Restaurants, Food & Bars",,,,230,229,229
+rolling-30d,state_industry,CO,Colorado,2026-11-26,2026-12-24,Manufacturing & Industrial,,,,223,221,0
+rolling-30d,state_industry,CO,Colorado,2026-11-26,2026-12-24,Fitness & Recreation,,,,217,0,0
+rolling-30d,state_industry,CO,Colorado,2026-11-26,2026-12-24,Nonprofit / Religious,,,,196,0,0
+rolling-30d,state_industry,CO,Colorado,2026-11-26,2026-12-24,Auto Services & Dealers,,,,173,173,173
+rolling-30d,state_industry,CO,Colorado,2026-11-26,2026-12-24,Beauty & Personal Care,,,,162,0,0
+rolling-30d,state_industry,CO,Colorado,2026-11-26,2026-12-24,Hospitality & Events,,,,150,0,0
+rolling-30d,state_industry,CO,Colorado,2026-11-26,2026-12-24,Agriculture & Cannabis,,,,147,0,0
+rolling-30d,state_industry,CO,Colorado,2026-11-26,2026-12-24,Security & Staffing,,,,50,50,50
+rolling-30d,state_industry,CO,Colorado,2026-11-26,2026-12-24,Childcare & Education,,,,48,39,0
+rolling-30d,state_top_area,CO,Colorado,2026-11-26,2026-12-24,,city,Denver,,2033,507,
+rolling-30d,state_top_area,CO,Colorado,2026-11-26,2026-12-24,,city,Colorado Springs,,856,221,
+rolling-30d,state_top_area,CO,Colorado,2026-11-26,2026-12-24,,city,Aurora,,719,287,
+rolling-30d,state_top_area,CO,Colorado,2026-11-26,2026-12-24,,city,Boulder,,292,44,
+rolling-30d,state_top_area,CO,Colorado,2026-11-26,2026-12-24,,city,Fort Collins,,274,70,
+rolling-30d,state_filing_date,CO,Colorado,2026-11-26,2026-12-24,,,,2026-11-26,223,,
+rolling-30d,state_filing_date,CO,Colorado,2026-11-26,2026-12-24,,,,2026-11-27,269,,
+rolling-30d,state_filing_date,CO,Colorado,2026-11-26,2026-12-24,,,,2026-11-28,154,,
+rolling-30d,state_filing_date,CO,Colorado,2026-11-26,2026-12-24,,,,2026-11-29,176,,
+rolling-30d,state_filing_date,CO,Colorado,2026-11-26,2026-12-24,,,,2026-11-30,551,,
+rolling-30d,state_filing_date,CO,Colorado,2026-11-26,2026-12-24,,,,2026-12-01,524,,
+rolling-30d,state_filing_date,CO,Colorado,2026-11-26,2026-12-24,,,,2026-12-02,481,,
+rolling-30d,state_filing_date,CO,Colorado,2026-11-26,2026-12-24,,,,2026-12-03,545,,
+rolling-30d,state_filing_date,CO,Colorado,2026-11-26,2026-12-24,,,,2026-12-04,363,,
+rolling-30d,state_filing_date,CO,Colorado,2026-11-26,2026-12-24,,,,2026-12-05,187,,
+rolling-30d,state_filing_date,CO,Colorado,2026-11-26,2026-12-24,,,,2026-12-06,205,,
+rolling-30d,state_filing_date,CO,Colorado,2026-11-26,2026-12-24,,,,2026-12-07,568,,
+rolling-30d,state_filing_date,CO,Colorado,2026-11-26,2026-12-24,,,,2026-12-08,533,,
+rolling-30d,state_filing_date,CO,Colorado,2026-11-26,2026-12-24,,,,2026-12-09,432,,
+rolling-30d,state_filing_date,CO,Colorado,2026-11-26,2026-12-24,,,,2026-12-10,428,,
+rolling-30d,state_filing_date,CO,Colorado,2026-11-26,2026-12-24,,,,2026-12-11,392,,
+rolling-30d,state_filing_date,CO,Colorado,2026-11-26,2026-12-24,,,,2026-12-12,194,,
+rolling-30d,state_filing_date,CO,Colorado,2026-11-26,2026-12-24,,,,2026-12-13,76,,
+rolling-30d,state_filing_date,CO,Colorado,2026-11-26,2026-12-24,,,,2026-12-14,500,,
+rolling-30d,state_filing_date,CO,Colorado,2026-11-26,2026-12-24,,,,2026-12-15,448,,
+rolling-30d,state_filing_date,CO,Colorado,2026-11-26,2026-12-24,,,,2026-12-16,452,,
+rolling-30d,state_filing_date,CO,Colorado,2026-11-26,2026-12-24,,,,2026-12-17,417,,
+rolling-30d,state_filing_date,CO,Colorado,2026-11-26,2026-12-24,,,,2026-12-18,389,,
+rolling-30d,state_filing_date,CO,Colorado,2026-11-26,2026-12-24,,,,2026-12-19,204,,
+rolling-30d,state_filing_date,CO,Colorado,2026-11-26,2026-12-24,,,,2026-12-20,152,,
+rolling-30d,state_filing_date,CO,Colorado,2026-11-26,2026-12-24,,,,2026-12-21,390,,
+rolling-30d,state_filing_date,CO,Colorado,2026-11-26,2026-12-24,,,,2026-12-22,391,,
+rolling-30d,state_filing_date,CO,Colorado,2026-11-26,2026-12-24,,,,2026-12-23,361,,
+rolling-30d,state_filing_date,CO,Colorado,2026-11-26,2026-12-24,,,,2026-12-24,214,,
+rolling-30d,state,NY,New York,2026-11-28,2026-12-24,,,,,13270,2810,2333
+rolling-30d,state_industry,NY,New York,2026-11-28,2026-12-24,Unclassified,,,,3597,0,0
+rolling-30d,state_industry,NY,New York,2026-11-28,2026-12-24,Professional Services,,,,1633,0,0
+rolling-30d,state_industry,NY,New York,2026-11-28,2026-12-24,Real Estate & Property Holding,,,,1620,0,0
+rolling-30d,state_industry,NY,New York,2026-11-28,2026-12-24,Holding / Investment Shell,,,,763,0,0
+rolling-30d,state_industry,NY,New York,2026-11-28,2026-12-24,Construction & Contractors,,,,749,749,749
+rolling-30d,state_industry,NY,New York,2026-11-28,2026-12-24,Retail & E-commerce,,,,647,0,0
+rolling-30d,state_industry,NY,New York,2026-11-28,2026-12-24,"Restaurants, Food & Bars",,,,588,587,575
+rolling-30d,state_industry,NY,New York,2026-11-28,2026-12-24,Healthcare & Wellness,,,,544,544,532
+rolling-30d,state_industry,NY,New York,2026-11-28,2026-12-24,Trucking & Transportation,,,,477,477,477
+rolling-30d,state_industry,NY,New York,2026-11-28,2026-12-24,"Cleaning, Landscaping & Home Services",,,,335,1,0
+rolling-30d,state_industry,NY,New York,2026-11-28,2026-12-24,Nonprofit / Religious,,,,326,0,0
+rolling-30d,state_industry,NY,New York,2026-11-28,2026-12-24,Technology & Software,,,,305,0,0
+rolling-30d,state_industry,NY,New York,2026-11-28,2026-12-24,Wholesale & Distribution,,,,287,0,0
+rolling-30d,state_industry,NY,New York,2026-11-28,2026-12-24,Beauty & Personal Care,,,,272,0,0
+rolling-30d,state_industry,NY,New York,2026-11-28,2026-12-24,Hospitality & Events,,,,257,1,0
+rolling-30d,state_industry,NY,New York,2026-11-28,2026-12-24,Auto Services & Dealers,,,,201,195,0
+rolling-30d,state_industry,NY,New York,2026-11-28,2026-12-24,Manufacturing & Industrial,,,,201,194,0
+rolling-30d,state_industry,NY,New York,2026-11-28,2026-12-24,Fitness & Recreation,,,,184,1,0
+rolling-30d,state_industry,NY,New York,2026-11-28,2026-12-24,Agriculture & Cannabis,,,,119,0,0
+rolling-30d,state_industry,NY,New York,2026-11-28,2026-12-24,Childcare & Education,,,,104,0,0
+rolling-30d,state_industry,NY,New York,2026-11-28,2026-12-24,Security & Staffing,,,,61,61,0
+rolling-30d,state_top_area,NY,New York,2026-11-28,2026-12-24,,county,Kings,,2371,428,
+rolling-30d,state_top_area,NY,New York,2026-11-28,2026-12-24,,county,Queens,,1652,443,
+rolling-30d,state_top_area,NY,New York,2026-11-28,2026-12-24,,county,New York,,1575,220,
+rolling-30d,state_top_area,NY,New York,2026-11-28,2026-12-24,,county,Nassau,,1350,268,
+rolling-30d,state_top_area,NY,New York,2026-11-28,2026-12-24,,county,Suffolk,,1070,243,
+rolling-30d,state_filing_date,NY,New York,2026-11-28,2026-12-24,,,,2026-11-28,128,,
+rolling-30d,state_filing_date,NY,New York,2026-11-28,2026-12-24,,,,2026-11-29,123,,
+rolling-30d,state_filing_date,NY,New York,2026-11-28,2026-12-24,,,,2026-11-30,681,,
+rolling-30d,state_filing_date,NY,New York,2026-11-28,2026-12-24,,,,2026-12-01,791,,
+rolling-30d,state_filing_date,NY,New York,2026-11-28,2026-12-24,,,,2026-12-02,709,,
+rolling-30d,state_filing_date,NY,New York,2026-11-28,2026-12-24,,,,2026-12-03,640,,
+rolling-30d,state_filing_date,NY,New York,2026-11-28,2026-12-24,,,,2026-12-04,578,,
+rolling-30d,state_filing_date,NY,New York,2026-11-28,2026-12-24,,,,2026-12-05,151,,
+rolling-30d,state_filing_date,NY,New York,2026-11-28,2026-12-24,,,,2026-12-06,160,,
+rolling-30d,state_filing_date,NY,New York,2026-11-28,2026-12-24,,,,2026-12-07,564,,
+rolling-30d,state_filing_date,NY,New York,2026-11-28,2026-12-24,,,,2026-12-08,808,,
+rolling-30d,state_filing_date,NY,New York,2026-11-28,2026-12-24,,,,2026-12-09,684,,
+rolling-30d,state_filing_date,NY,New York,2026-11-28,2026-12-24,,,,2026-12-10,693,,
+rolling-30d,state_filing_date,NY,New York,2026-11-28,2026-12-24,,,,2026-12-11,556,,
+rolling-30d,state_filing_date,NY,New York,2026-11-28,2026-12-24,,,,2026-12-12,145,,
+rolling-30d,state_filing_date,NY,New York,2026-11-28,2026-12-24,,,,2026-12-13,115,,
+rolling-30d,state_filing_date,NY,New York,2026-11-28,2026-12-24,,,,2026-12-14,802,,
+rolling-30d,state_filing_date,NY,New York,2026-11-28,2026-12-24,,,,2026-12-15,687,,
+rolling-30d,state_filing_date,NY,New York,2026-11-28,2026-12-24,,,,2026-12-16,701,,
+rolling-30d,state_filing_date,NY,New York,2026-11-28,2026-12-24,,,,2026-12-17,626,,
+rolling-30d,state_filing_date,NY,New York,2026-11-28,2026-12-24,,,,2026-12-18,515,,
+rolling-30d,state_filing_date,NY,New York,2026-11-28,2026-12-24,,,,2026-12-19,131,,
+rolling-30d,state_filing_date,NY,New York,2026-11-28,2026-12-24,,,,2026-12-20,131,,
+rolling-30d,state_filing_date,NY,New York,2026-11-28,2026-12-24,,,,2026-12-21,645,,
+rolling-30d,state_filing_date,NY,New York,2026-11-28,2026-12-24,,,,2026-12-22,657,,
+rolling-30d,state_filing_date,NY,New York,2026-11-28,2026-12-24,,,,2026-12-23,560,,
+rolling-30d,state_filing_date,NY,New York,2026-11-28,2026-12-24,,,,2026-12-24,289,,
+rolling-30d,state,PA,Pennsylvania,2026-11-26,2026-11-30,,,,,577,222,151
+rolling-30d,state_industry,PA,Pennsylvania,2026-11-26,2026-11-30,Unclassified,,,,137,0,0
+rolling-30d,state_industry,PA,Pennsylvania,2026-11-26,2026-11-30,Professional Services,,,,70,0,0
+rolling-30d,state_industry,PA,Pennsylvania,2026-11-26,2026-11-30,Trucking & Transportation,,,,45,45,45
+rolling-30d,state_industry,PA,Pennsylvania,2026-11-26,2026-11-30,Construction & Contractors,,,,44,44,44
+rolling-30d,state_industry,PA,Pennsylvania,2026-11-26,2026-11-30,"Cleaning, Landscaping & Home Services",,,,36,36,0
+rolling-30d,state_industry,PA,Pennsylvania,2026-11-26,2026-11-30,Real Estate & Property Holding,,,,36,0,0
+rolling-30d,state_industry,PA,Pennsylvania,2026-11-26,2026-11-30,Healthcare & Wellness,,,,24,23,23
+rolling-30d,state_industry,PA,Pennsylvania,2026-11-26,2026-11-30,Manufacturing & Industrial,,,,22,22,0
+rolling-30d,state_industry,PA,Pennsylvania,2026-11-26,2026-11-30,Technology & Software,,,,21,0,0
+rolling-30d,state_industry,PA,Pennsylvania,2026-11-26,2026-11-30,"Restaurants, Food & Bars",,,,20,20,20
+rolling-30d,state_industry,PA,Pennsylvania,2026-11-26,2026-11-30,Holding / Investment Shell,,,,19,0,0
+rolling-30d,state_industry,PA,Pennsylvania,2026-11-26,2026-11-30,Retail & E-commerce,,,,19,0,0
+rolling-30d,state_industry,PA,Pennsylvania,2026-11-26,2026-11-30,Nonprofit / Religious,,,,16,0,0
+rolling-30d,state_industry,PA,Pennsylvania,2026-11-26,2026-11-30,Auto Services & Dealers,,,,15,15,15
+rolling-30d,state_industry,PA,Pennsylvania,2026-11-26,2026-11-30,Fitness & Recreation,,,,14,0,0
+rolling-30d,state_industry,PA,Pennsylvania,2026-11-26,2026-11-30,Hospitality & Events,,,,10,0,0
+rolling-30d,state_industry,PA,Pennsylvania,2026-11-26,2026-11-30,Beauty & Personal Care,,,,9,0,0
+rolling-30d,state_industry,PA,Pennsylvania,2026-11-26,2026-11-30,Wholesale & Distribution,,,,8,8,0
+rolling-30d,state_industry,PA,Pennsylvania,2026-11-26,2026-11-30,Childcare & Education,,,,5,5,0
+rolling-30d,state_industry,PA,Pennsylvania,2026-11-26,2026-11-30,Security & Staffing,,,,4,4,4
+rolling-30d,state_industry,PA,Pennsylvania,2026-11-26,2026-11-30,Agriculture & Cannabis,,,,3,0,0
+rolling-30d,state_top_area,PA,Pennsylvania,2026-11-26,2026-11-30,,county,Philadelphia,,127,53,
+rolling-30d,state_top_area,PA,Pennsylvania,2026-11-26,2026-11-30,,county,Allegheny,,44,16,
+rolling-30d,state_top_area,PA,Pennsylvania,2026-11-26,2026-11-30,,county,Bucks,,39,15,
+rolling-30d,state_top_area,PA,Pennsylvania,2026-11-26,2026-11-30,,county,Montgomery,,37,10,
+rolling-30d,state_top_area,PA,Pennsylvania,2026-11-26,2026-11-30,,county,Delaware,,26,9,
+rolling-30d,state_filing_date,PA,Pennsylvania,2026-11-26,2026-11-30,,,,2026-11-26,111,,
+rolling-30d,state_filing_date,PA,Pennsylvania,2026-11-26,2026-11-30,,,,2026-11-27,144,,
+rolling-30d,state_filing_date,PA,Pennsylvania,2026-11-26,2026-11-30,,,,2026-11-28,99,,
+rolling-30d,state_filing_date,PA,Pennsylvania,2026-11-26,2026-11-30,,,,2026-11-29,94,,
+rolling-30d,state_filing_date,PA,Pennsylvania,2026-11-26,2026-11-30,,,,2026-11-30,129,,
+rolling-30d,state,TX,Texas,2026-11-30,2026-12-23,,,,,13981,5343,2649
+rolling-30d,state_industry,TX,Texas,2026-11-30,2026-12-23,Retail & E-commerce,,,,5476,1,0
+rolling-30d,state_industry,TX,Texas,2026-11-30,2026-12-23,"Restaurants, Food & Bars",,,,1564,1564,1120
+rolling-30d,state_industry,TX,Texas,2026-11-30,2026-12-23,Professional Services,,,,1122,0,0
+rolling-30d,state_industry,TX,Texas,2026-11-30,2026-12-23,Manufacturing & Industrial,,,,931,725,0
+rolling-30d,state_industry,TX,Texas,2026-11-30,2026-12-23,Construction & Contractors,,,,733,733,733
+rolling-30d,state_industry,TX,Texas,2026-11-30,2026-12-23,Technology & Software,,,,720,0,0
+rolling-30d,state_industry,TX,Texas,2026-11-30,2026-12-23,Wholesale & Distribution,,,,686,520,0
+rolling-30d,state_industry,TX,Texas,2026-11-30,2026-12-23,Auto Services & Dealers,,,,665,471,471
+rolling-30d,state_industry,TX,Texas,2026-11-30,2026-12-23,"Cleaning, Landscaping & Home Services",,,,567,470,0
+rolling-30d,state_industry,TX,Texas,2026-11-30,2026-12-23,Beauty & Personal Care,,,,343,0,0
+rolling-30d,state_industry,TX,Texas,2026-11-30,2026-12-23,Fitness & Recreation,,,,210,176,0
+rolling-30d,state_industry,TX,Texas,2026-11-30,2026-12-23,Healthcare & Wellness,,,,187,187,137
+rolling-30d,state_industry,TX,Texas,2026-11-30,2026-12-23,Hospitality & Events,,,,184,141,0
+rolling-30d,state_industry,TX,Texas,2026-11-30,2026-12-23,Trucking & Transportation,,,,158,158,158
+rolling-30d,state_industry,TX,Texas,2026-11-30,2026-12-23,Agriculture & Cannabis,,,,105,93,0
+rolling-30d,state_industry,TX,Texas,2026-11-30,2026-12-23,Real Estate & Property Holding,,,,97,0,0
+rolling-30d,state_industry,TX,Texas,2026-11-30,2026-12-23,Childcare & Education,,,,84,74,0
+rolling-30d,state_industry,TX,Texas,2026-11-30,2026-12-23,Nonprofit / Religious,,,,74,0,0
+rolling-30d,state_industry,TX,Texas,2026-11-30,2026-12-23,Security & Staffing,,,,40,30,30
+rolling-30d,state_industry,TX,Texas,2026-11-30,2026-12-23,Holding / Investment Shell,,,,21,0,0
+rolling-30d,state_industry,TX,Texas,2026-11-30,2026-12-23,Unclassified,,,,14,0,0
+rolling-30d,state_top_area,TX,Texas,2026-11-30,2026-12-23,,county,Harris,,2213,858,
+rolling-30d,state_top_area,TX,Texas,2026-11-30,2026-12-23,,county,Dallas,,1164,442,
+rolling-30d,state_top_area,TX,Texas,2026-11-30,2026-12-23,,county,Travis,,950,312,
+rolling-30d,state_top_area,TX,Texas,2026-11-30,2026-12-23,,county,Tarrant,,902,340,
+rolling-30d,state_top_area,TX,Texas,2026-11-30,2026-12-23,,county,Bexar,,867,333,
+rolling-30d,state_filing_date,TX,Texas,2026-11-30,2026-12-23,,,,2026-11-30,410,,
+rolling-30d,state_filing_date,TX,Texas,2026-11-30,2026-12-23,,,,2026-12-01,1591,,
+rolling-30d,state_filing_date,TX,Texas,2026-11-30,2026-12-23,,,,2026-12-02,716,,
+rolling-30d,state_filing_date,TX,Texas,2026-11-30,2026-12-23,,,,2026-12-03,778,,
+rolling-30d,state_filing_date,TX,Texas,2026-11-30,2026-12-23,,,,2026-12-04,752,,
+rolling-30d,state_filing_date,TX,Texas,2026-11-30,2026-12-23,,,,2026-12-05,441,,
+rolling-30d,state_filing_date,TX,Texas,2026-11-30,2026-12-23,,,,2026-12-07,370,,
+rolling-30d,state_filing_date,TX,Texas,2026-11-30,2026-12-23,,,,2026-12-08,940,,
+rolling-30d,state_filing_date,TX,Texas,2026-11-30,2026-12-23,,,,2026-12-09,736,,
+rolling-30d,state_filing_date,TX,Texas,2026-11-30,2026-12-23,,,,2026-12-10,713,,
+rolling-30d,state_filing_date,TX,Texas,2026-11-30,2026-12-23,,,,2026-12-11,825,,
+rolling-30d,state_filing_date,TX,Texas,2026-11-30,2026-12-23,,,,2026-12-12,468,,
+rolling-30d,state_filing_date,TX,Texas,2026-11-30,2026-12-23,,,,2026-12-14,351,,
+rolling-30d,state_filing_date,TX,Texas,2026-11-30,2026-12-23,,,,2026-12-15,919,,
+rolling-30d,state_filing_date,TX,Texas,2026-11-30,2026-12-23,,,,2026-12-16,715,,
+rolling-30d,state_filing_date,TX,Texas,2026-11-30,2026-12-23,,,,2026-12-17,639,,
+rolling-30d,state_filing_date,TX,Texas,2026-11-30,2026-12-23,,,,2026-12-18,588,,
+rolling-30d,state_filing_date,TX,Texas,2026-11-30,2026-12-23,,,,2026-12-19,349,,
+rolling-30d,state_filing_date,TX,Texas,2026-11-30,2026-12-23,,,,2026-12-20,1,,
+rolling-30d,state_filing_date,TX,Texas,2026-11-30,2026-12-23,,,,2026-12-21,256,,
+rolling-30d,state_filing_date,TX,Texas,2026-11-30,2026-12-23,,,,2026-12-22,923,,
+rolling-30d,state_filing_date,TX,Texas,2026-11-30,2026-12-23,,,,2026-12-23,500,,
